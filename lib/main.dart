@@ -12,7 +12,6 @@ class MyApp extends StatelessWidget {
   }
 }
 
-//MinhaSegundaAtividade
 // Tela Home com 3 botões
 class HomeScreen extends StatelessWidget {
   @override
